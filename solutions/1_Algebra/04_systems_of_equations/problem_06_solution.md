@@ -23,4 +23,4 @@ The geometric picture needs one exception. If $a\notin\{0,2\}$, the two equation
 
 ## Verification and Consistency Checks
 
-At $a=2$, both equations describe the same line. Otherwise they are parallel, distinct lines.
+At $a=2$, both equations describe the same line. For $a\notin\{0,2\}$, the lines are parallel and distinct; at $a=0$, the second equation is $0=4$ and describes no line.

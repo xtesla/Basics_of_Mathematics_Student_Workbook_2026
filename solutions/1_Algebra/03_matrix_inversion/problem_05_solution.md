@@ -58,7 +58,7 @@ To check the full multiplication, multiply $A$ by twice the inverse:
 
 ```math
 A\,(2A^{-1})=\begin{pmatrix}
-1-1+0&-1+1+0&1-1+0\\
+1+1+0&-1+1+0&1-1+0\\
 0+1-1&0+1+1&0-1+1\\
 1+0-1&-1+0+1&1+0+1
 \end{pmatrix}=\begin{pmatrix}2&0&0\\0&2&0\\0&0&2\end{pmatrix}.
